@@ -1,8 +1,12 @@
 # Why One Brain Is Not Enough
 
-> **Editor's note (2026-07-15):** BAION's later work refined the claim this piece makes about validation. Independent convergence is **evidence of consistency under documented independence assumptions — not proof of truth**. Models can converge because they share training data, repeat the same popular misconception, rely on the same flawed source, or inherit the same blind spot. Convergence becomes decision-grade only when combined with source quality, task controls, contradictory-evidence checks, and human authority — the "human always decides" off-ramp described below was already the right instinct; the word "validated" overstated what crossing a threshold establishes. The refined, executable form of this discipline is published at [BaionSyS/baion-vault-method](https://github.com/BaionSyS/baion-vault-method) (receipts establish state; positive controls before negative results; preserved retractions). Body below is unchanged per `BAION_PUBLICATION_REVISION_POLICY` §2.2.
+> **Editor's note (2026-07-15):** BAION's later work refined the claim this piece makes about validation. Independent convergence is **evidence of consistency under documented independence assumptions — not proof of truth**. Models can converge because they share training data, repeat the same popular misconception, rely on the same flawed source, or inherit the same blind spot. Convergence becomes decision-grade only when combined with source quality, task controls, contradictory-evidence checks, and human authority — the "human always decides" off-ramp described below was already the right instinct; the word "validated" overstated what crossing a threshold establishes. The refined, executable form of this discipline is published at [BaionSyS/baion-vault-method](https://github.com/BaionSyS/baion-vault-method) (receipts establish state; positive controls before negative results; preserved retractions). Body below is preserved unchanged as a historical record; dated notes supersede the body where they conflict.
 
-> **Editor's note (2026-04-25):** This file is a pre-rebrand draft from when the project was named ATTUNE / AttuneCommons. The project has since been renamed BAION (Biological AI Orchestration Network); the active organization is [BaionSyS/framework](https://github.com/BaionSyS/framework). The canonical Piece 3 — *Without Convergence, Nothing Holds* — was subsequently published on Dev.to: <https://dev.to/samullinsjr/without-convergence-nothing-holds-on5>. This file is preserved as historical record per `BAION_PUBLICATION_REVISION_POLICY` §2.2. Body below is unchanged from original publication.
+> **Editor's note (2026-04-25):** This file is a pre-rebrand draft from when the project was named ATTUNE / AttuneCommons. The project has since been renamed BAION (Biological AI Orchestration Network); the active organization is [BaionSyS/framework](https://github.com/BaionSyS/framework). The canonical Piece 3 — *Without Convergence, Nothing Holds* — was subsequently published on Dev.to: <https://dev.to/samullinsjr/without-convergence-nothing-holds-on5>. This file is preserved as a historical record; the body below is unchanged from original publication, and dated notes supersede the body where they conflict.
+
+> **Correction note (2026-12-11):** The containment sentence in *Why the language matters* — "A compromise in one layer does not spread to another. The language boundary is a security boundary." — is **superseded** and should not be read as a current claim. A language boundary alone does not contain compromise; isolation also depends on processes, privileges, memory, serialization, and input-validation boundaries, with controls demonstrated per component. See the isolation note in [docs/governance-framework.md](./governance-framework.md), which states that boundary in full.
+
+> **Series index (2026-12-11):** The canonical series order is Piece 1 *Without Convergence, Nothing Holds* ([canonical article](https://dev.to/samullinsjr/without-convergence-nothing-holds-on5)); Piece 2 *How the Body Governs Itself* ([docs/governance-framework.md](./governance-framework.md)); Piece 3 *Why One Brain Is Not Enough* — this file ([docs/convergence.md](./convergence.md)); Piece 4 *Charge for Responsibility, Not Control* ([docs/business-ethics.md](./business-ethics.md)). Earlier drafts misnumbered these installments and pointed at the pre-rebrand organization; those labels are superseded by this index.
 
 ---
 
@@ -84,8 +88,10 @@ More organs follow. The body is growing.
 
 ---
 
-*This is Piece 3 of the ATTUNE framework series.*
-*[Piece 1: Without Convergence, Nothing Holds](https://github.com/AttuneCommons/framework)*
-*[Piece 2: How the Body Governs Itself](https://github.com/AttuneCommons/framework/blob/main/docs/governance-framework.md)*
+*This file is the Piece 3 draft of the BAION framework series (pre-rebrand ATTUNE draft; body preserved above, superseded labels corrected by the 2026-12-11 series index).*
+*[Piece 1: Without Convergence, Nothing Holds (canonical article)](https://dev.to/samullinsjr/without-convergence-nothing-holds-on5)*
+*[Piece 2: How the Body Governs Itself](https://github.com/BaionSyS/framework/blob/main/docs/governance-framework.md)*
+*[Piece 3: Why One Brain Is Not Enough (this file)](https://github.com/BaionSyS/framework/blob/main/docs/convergence.md)*
+*[Piece 4: Charge for Responsibility, Not Control](https://github.com/BaionSyS/framework/blob/main/docs/business-ethics.md)*
 
-*[Attune Commons on GitHub](https://github.com/AttuneCommons/framework)*
+*[BaionSyS/framework on GitHub](https://github.com/BaionSyS/framework)*

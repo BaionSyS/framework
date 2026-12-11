@@ -1,13 +1,17 @@
-## BAION — The 4 Body Problem
+# BAION — The 4 Body Problem
 
-> **Editor's note (2026-07-15; strengthened 2026-07-19):** The sentence "**When the threshold is crossed, the result is trusted**" — in *Why bacteria matters*, below — is **superseded** and should not be read as a current claim. Crossing a convergence threshold produces **evidence of consistency under documented independence assumptions**, not established truth; it becomes decision-grade only with source quality, task controls, and human authority. Read that sentence as: *when the threshold is crossed, the result is treated as convergent evidence, pending those controls* — not as established truth. The refined, executable discipline is published at [BaionSyS/baion-vault-method](https://github.com/BaionSyS/baion-vault-method). The essay body below is preserved unchanged per `BAION_PUBLICATION_REVISION_POLICY` §2.2 (supersede, never replace).
+> **Current guide (2026-12-11):** This page preserves the historical essay below as an archive. Bacterial quorum sensing inspired the analogy, and the four biological systems discussed — mycelium, bacteria, octopus, and the human brain — are design analogies for BAION layers, not literal claims that software works the way bodies do. On quorum sensing: when autoinducer concentration crosses a threshold the population tends to shift behavior together, but individual cells can respond differently even within one population, so the archived sentence about every cell switching simultaneously should be read as a simplified analogy, not a biological or engineering guarantee. Dated editorial notes supersede the archived body where they conflict. Series: Piece 1 *Without Convergence, Nothing Holds* ([canonical article](https://dev.to/samullinsjr/without-convergence-nothing-holds-on5)); Piece 2 *How the Body Governs Itself* ([docs/governance-framework.md](./docs/governance-framework.md)); Piece 3 *Why One Brain Is Not Enough* ([docs/convergence.md](./docs/convergence.md)); Piece 4 *Charge for Responsibility, Not Control* ([docs/business-ethics.md](./docs/business-ethics.md)).
+
+## BAION — The 4 Body Problem (archived essay)
+
+> **Editor's note (2026-07-15; strengthened 2026-07-19):** The sentence "**When the threshold is crossed, the result is trusted**" — in *Why bacteria matter*, below — is **superseded** and should not be read as a current claim. Crossing a convergence threshold produces **evidence of consistency under documented independence assumptions**, not established truth; it becomes decision-grade only with source quality, task controls, and human authority. Read that sentence as: *when the threshold is crossed, the result is treated as convergent evidence, pending those controls* — not as established truth. The refined, executable discipline is published at [BaionSyS/baion-vault-method](https://github.com/BaionSyS/baion-vault-method). The essay body below is preserved unchanged as a historical record; dated notes supersede the body where they conflict.
 
 ---
 
 ## Table Of Contents
 * [Four biological models](#four-biological-models)
 * [The synthesis](#the-synthesis)
-* [Why bacteria matters](#why-bacteria-matters)
+* [Why bacteria matter](#why-bacteria-matters)
 * [Beyond the body](#beyond-the-body)
 
 
@@ -38,7 +42,8 @@ Below the thalamus, octopus and bacterial principles dominate. Above it, human p
 * **Octopus** coordinates a body but cannot reason deeply. 
 * **The human brain** reasons deeply but depends on all the layers below it to function.
 
-## Why bacteria matters
+<a id="why-bacteria-matters"></a>
+## Why bacteria matter
 
 The previous piece — *Without Convergence, Nothing Holds* — described **Bounce**, the mechanism by which BAION validates decisions through independent convergence rather than trusting any single AI model.
 

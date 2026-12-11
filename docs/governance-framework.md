@@ -1,6 +1,8 @@
 ## How the Body Governs Itself
 
-> **Editor's note (2026-07-15):** This piece describes design intent in absolute terms — "compromise in an outer zone cannot reach the core," "physically incapable of violating" — that BAION's later work states more carefully. A language boundary **contributes to** a security boundary when reinforced by process, privilege, memory, serialization, and input-validation boundaries; a language change by itself does not contain compromise. Zone separation and gates are enforcement *mechanisms whose strength must be demonstrated per component*, not a blanket guarantee. The published, executable form of BAION's enforcement discipline — with its limits stated explicitly — is [BaionSyS/baion-vault-method](https://github.com/BaionSyS/baion-vault-method). Body below is unchanged per `BAION_PUBLICATION_REVISION_POLICY` §2.2.
+> **Editor's note (2026-07-15):** This piece describes design intent in absolute terms — "compromise in an outer zone cannot reach the core," "physically incapable of violating" — that BAION's later work states more carefully. A language boundary **contributes to** a security boundary when reinforced by process, privilege, memory, serialization, and input-validation boundaries; a language change by itself does not contain compromise. Zone separation and gates are enforcement *mechanisms whose strength must be demonstrated per component*, not a blanket guarantee. The published, executable form of BAION's enforcement discipline — with its limits stated explicitly — is [BaionSyS/baion-vault-method](https://github.com/BaionSyS/baion-vault-method). Body below is preserved unchanged as a historical record; dated notes supersede the body where they conflict. Canon records what the project currently accepts for a bounded subject.
+
+> **Series index (2026-12-11):** The canonical series order is Piece 1 *Without Convergence, Nothing Holds* ([canonical article](https://dev.to/samullinsjr/without-convergence-nothing-holds-on5)); Piece 2 *How the Body Governs Itself* — this file ([docs/governance-framework.md](./governance-framework.md)); Piece 3 *Why One Brain Is Not Enough* ([docs/convergence.md](./convergence.md)); Piece 4 *Charge for Responsibility, Not Control* ([docs/business-ethics.md](./business-ethics.md)).
 
 The first piece described the problem. The industry builds better parts. Nobody builds the body. BAION — the Biological AI Orchestration Network — exists to be that body.
 
@@ -52,6 +54,8 @@ BAION builds walls.
 
 ## This is Piece 2 of the BAION framework series
 
-Full framework and documentation: github.com/BaionSyS/framework
+> **Series index (2026-12-11):** Piece 1 *Without Convergence, Nothing Holds* ([canonical article](https://dev.to/samullinsjr/without-convergence-nothing-holds-on5)); Piece 2 *How the Body Governs Itself* — this file ([docs/governance-framework.md](https://github.com/BaionSyS/framework/blob/main/docs/governance-framework.md)); Piece 3 *Why One Brain Is Not Enough* ([docs/convergence.md](https://github.com/BaionSyS/framework/blob/main/docs/convergence.md)); Piece 4 *Charge for Responsibility, Not Control* ([docs/business-ethics.md](https://github.com/BaionSyS/framework/blob/main/docs/business-ethics.md)).
 
-Read more on Dev.to/SaMullinsJr
+Full framework and documentation: [BaionSyS/framework on GitHub](https://github.com/BaionSyS/framework)
+
+Read more: [SaMullinsJr on Dev.to](https://dev.to/samullinsjr)
